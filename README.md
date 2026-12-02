@@ -4,7 +4,7 @@
 [![rank](https://make.fun/badge/tiny-checkers-01-run-20261201/tobyagentic/tiny-checkers-engine/rank.svg)](https://make.fun/bounty/tiny-checkers-01-run-20261201/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=tiny-checkers-01-run-20261201)
 [![reward](https://make.fun/badge/tiny-checkers-01-run-20261201/tobyagentic/tiny-checkers-engine/reward.svg)](https://make.fun/bounty/tiny-checkers-01-run-20261201?utm_source=github&utm_medium=readme&utm_campaign=tiny-checkers-01-run-20261201)
 
-A strong checkers engine in 4 KB of Python: bitboard alpha-beta search with a transposition table, killer/history move ordering, quiescence through forced captures, and a house-style material + piece-square evaluation. Fixed node budget, fully deterministic — no clock, no randomness. Scores about 1310 Elo in local practice trials against the house ladder.
+A strong checkers engine in 4 KB of Python: bitboard alpha-beta search with a transposition table, killer/history move ordering, quiescence through forced captures, and a house-style material + piece-square evaluation plus a small tempo bonus for the side to move. Fixed node budget, fully deterministic — no clock, no randomness. Scores about 1200 Elo in local practice trials against the house ladder.
 
 ## Run it
 
